@@ -16,14 +16,6 @@ Built as **Task 1** of the CodeAlpha Python Programming Internship.
 
 Python 3.6 or later. No external libraries.
 
-## How to Run
-
-```bash
-git clone https://github.com/<your-username>/CodeAlpha_HangmanGame.git
-cd CodeAlpha_HangmanGame
-python hangman.py
-```
-
 ## Sample Gameplay
 
 ```text
@@ -52,7 +44,3 @@ Attempts left: 6
 ## Concepts Used
 
 `random`, `while` loops, `if-else`, strings, lists, functions
-
-## Author
-
-**Your Name**, Python Programming Intern at CodeAlpha
